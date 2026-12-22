@@ -232,7 +232,7 @@ All per-flavor dispatchers share the same 5-positional-arg shape: `<round_n> <ar
 
 ## Live example
 
-`/Users/liorberman/Developer/polymarket-bot/research/spx-vol-research/` is the originating live example:
+The originating live example was a private research project (an SPX volatility study):
 - `RESEARCH.md` (final converged document — example of the structure to aim for)
 - `RESEARCH-REVIEW-R1.md` through `RESEARCH-REVIEW-R6.md` (example of how reviews evolve across rounds)
 - `DEVIATIONS-FROM-REVIEW-R1.md` through `R6.md` (example of integration discipline + how pushbacks get documented)
